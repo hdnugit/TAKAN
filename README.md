@@ -1,7 +1,7 @@
 ##  TAKAN
 # Out-of-Distribution Detection in Continual Learning
 
-Official implementation of our NeurIPS 2026 paper:
+Official implementation of our NeurIPS 2026 [paper](https://openreview.net/pdf?id=tUbhxJCUrN):
 
 **Out-of-Distribution Detection in Continual Learning**
 
