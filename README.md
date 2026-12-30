@@ -21,7 +21,7 @@ Please follow the setup steps in [CODA-Prompt].
  * Create a folder `data/`
  * **CUB200**: retrive from: https://www.kaggle.com/datasets/cyizhuo/cub-200-2011-by-classes-folder
  * **ImageNet-R**: retrieve from: https://github.com/hendrycks/imagenet-r
- * **DomainNet**: retrieve from: https://www.cs.toronto.edu/~kriz/cifar.html
+ * **CIFAR-100**: retrieve from: https://www.cs.toronto.edu/~kriz/cifar.html
 
 ## Training
 All commands should be run under the project root directory.
