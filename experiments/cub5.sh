@@ -2,12 +2,12 @@ DATASET=CUB
 N_CLASS=200
 
 # save directory
-OUTDIR=/outputs/${DATASET}/CUB5_linear
+OUTDIR=outputs/${DATASET}/CUB5_linear
 
 # hard coded inputs
 GPUID='0'
 CONFIG=configs/cub_5tasks.yaml
-REPEAT=5
+REPEAT=3
 OVERWRITE=1
 
 # process inputs
@@ -27,12 +27,12 @@ python -u run.py --config $CONFIG --gpuid $GPUID --repeat $REPEAT --overwrite $O
 ###############################################################
 
 # save directory
-OUTDIR=/outputs/${DATASET}/CUB5_takan
+OUTDIR=outputs/${DATASET}/CUB5_takan
 
 # hard coded inputs
 GPUID='0'
 CONFIG=configs/cub_5tasks_kac.yaml
-REPEAT=5
+REPEAT=3
 OVERWRITE=1
 
 # process inputs
